@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.vela.thirteen",
+    "restype": "quick_app",
+    "name": "第十三层",
+    "description": "纯文字恐怖。每天 1:47 回家，电梯总在十三层停下——那层不住人，只住没说完的话。五章八结局，含密码锁与门牌推理。",
+    "preview": [
+      "media/9097ac12-8edb-4a01-a587-31c57ed51331.png",
+      "media/shot04.png",
+      "media/shot03.png",
+      "media/shot02.png"
+    ],
+    "icon": "media/icon_1024.webp",
+    "cover": "media/348a744f-a670-45e4-92bd-240208b8b4da.png",
+    "author": [
+      {
+        "name": "xiaolingld123",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.5.0",
+      "file_name": "downloads/com.vela.thirteen.debug.1.5.0.rpk",
+      "versionCode": 8
+    }
+  },
+  "ext": {}
+}
