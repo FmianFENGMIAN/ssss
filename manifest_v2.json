@@ -1,17 +1,16 @@
 {
   "item": {
-    "id": "com.vela.thirteen",
+    "id": "com.palesignal.thirteen",
     "restype": "quick_app",
     "name": "第十三层",
-    "description": "纯文字恐怖。每天 1:47 回家，电梯总在十三层停下——那层不住人，只住没说完的话。五章八结局，含密码锁与门牌推理。",
+    "description": "第十三层》是一款为小米手环 9 制作的纯文字恐怖游戏：没有一张图片、没有音频、没有任何联网请求，全部氛围都靠排版、断句和光，在 192×490 的腕上小屏里撑起来。\n\n深夜回到自己住的楼，电梯却停在了不存在的十三层。\n\n・34 个节点、五章、8 个结局，一条线约 3 分钟\n・打字机式逐字演出，红色光标、扫描线、故障闪屏、震屏\n・线索系统：撕通知、看猫眼、读墙上的记录才能解锁关键选项\n・DV 电量：每次 “细看” 都要付电，归零就是结局 07\n・三位数密码锁与门牌推理，答案藏在楼道通知里\n\n存档保存在手表本地，完全离线。。",
     "preview": [
-      "media/9097ac12-8edb-4a01-a587-31c57ed51331.png",
-      "media/shot04.png",
-      "media/shot03.png",
-      "media/shot02.png"
+      "media/screenShot_1796602753.png",
+      "media/screenShot_1796602828.png",
+      "media/screenShot_1796602915.png"
     ],
-    "icon": "media/icon_1024.webp",
-    "cover": "media/348a744f-a670-45e4-92bd-240208b8b4da.png",
+    "icon": "media/icon-512 (1).png",
+    "cover": "media/header-1536x1024 (1).png",
     "author": [
       {
         "name": "xiaolingld123",
@@ -22,10 +21,15 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.5.0",
-      "file_name": "downloads/com.vela.thirteen.debug.1.5.0.rpk",
-      "versionCode": 8
+      "version": "1.5.1",
+      "file_name": "downloads/com.palesignal.thirteen.release.1.5.1.rpk",
+      "versionCode": 9
     }
   },
-  "ext": {}
+  "ext": {
+    "nsfw": {
+      "reason": "恐怖元素"
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
